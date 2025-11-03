@@ -1,0 +1,87 @@
+/* --- Outer Container --- */
+.slider-container5 {
+  padding: 60px 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+  margin: 60px auto;
+  max-width: 600px;
+
+  position: relative;
+}
+
+.slick-track {
+  display: flex;
+  align-items: center;
+}
+
+/* --- Individual Logo Container --- */
+.slider-container5 .slick-slide {
+  display: flex !important;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+/* --- Logo Styling --- */
+.slider-container5 img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.9;
+  filter: grayscale(20%);
+  transition: all 0.3s ease-in-out;
+}
+
+.slider-container5 img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+/* --- Slick Controls Hidden (since it's continuous autoplay) --- */
+.slick-prev,
+.slick-next,
+.slick-dots {
+  display: none !important;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+  .slider-container5 {
+    padding: 40px 60px;
+  }
+
+  .slider-container5 img {
+    width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slider-container5 {
+    padding: 30px 40px;
+  }
+
+  .slider-container5 img {
+    width: 100px;
+  }
+
+  .slider-container5::before {
+    font-size: 14px;
+    padding: 4px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slider-container5 {
+    padding: 20px;
+    margin: 40px 10px;
+  }
+
+  .slider-container5 img {
+    width: 80px;
+  }
+
+  .slider-container5::before {
+    font-size: 13px;
+  }
+}

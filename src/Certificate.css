@@ -1,0 +1,49 @@
+.certificate {
+  padding: 40px 20px;
+}
+
+.certificate .block1 {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.certificate .block2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+
+.certificate .block2 img {
+  border-radius: 8px;
+  width: 200px;
+  height: auto;
+  box-shadow: 0 4px 8px #0000001a;
+}
+
+@media (max-width: 767px) {
+  .certificate .block1,
+  .certificate .block2 {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .certificate .block2 img {
+    width: 150px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .certificate .block1,
+  .certificate .block2 {
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+  }
+
+  .certificate .block2 img {
+    width: 180px;
+  }
+}

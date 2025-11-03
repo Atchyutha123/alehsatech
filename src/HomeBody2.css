@@ -1,0 +1,32 @@
+.homebody2{
+    background-color: aliceblue;
+    padding: 30px;
+    margin: 0px;
+}
+.homebody2-1{
+    max-width: 1250px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+}
+.homebody2-2{
+    max-width: 280px;
+    background-color: white;
+    height: 150px;
+    text-align: center;
+    border-radius: 10px;
+}
+.homebody2-3{
+    text-align: center;
+}
+@media (max-width:768px){
+    .homebody2-1{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+}

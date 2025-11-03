@@ -1,0 +1,191 @@
+.contact{
+    text-align: center;
+    background-color: rgb(81, 79, 79);
+    padding: 20px;
+    max-height: 300px;
+    height: 300px;
+}
+.contact h1{
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+}
+.contact-1{
+    border: 2px solid white;
+    border-radius: 100px;
+    margin: 0;
+    font-weight: 700;
+    display: inline-flex;
+    padding: 0px 10px;
+}
+.contact-1 ol{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 5px 0px;
+    padding-left: 10px;
+}
+.contact-1 li a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.contact-1 li a :hover{
+    color: brown;
+}
+
+.contact-2{
+    background-color: #fff;
+    padding: 20px;
+}
+.contact-2-1{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap: 10px;
+}
+.contact-2-2{
+    background-color: #fff;
+    border: 1px solid #ececec;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 4px 6px #ececec;
+}
+.contact-2-3 h5{
+    color: rgb(205, 24, 24);
+    font-size: 20px;
+    margin: 10px 0px;
+}
+
+.contact-2-3 h2{
+    font-size: 32px;
+    margin: 10px 0px;
+}
+.contact-2-3 p{
+    font-size: 18px;
+    margin: 10px 0px
+}
+.contact-2-4{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-2-5{
+    background-color: #fff;
+    box-shadow: 0px 4px 8px #ececec;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.contact-2-5 span{
+    flex: none;
+    width: 70px;
+    height: 70px;
+    background-color: #b32323;
+    border-radius: 150px;
+    justify-content: center;
+    align-items: center;
+    min-width: 50px;
+    height: 50px;
+    display: flex;
+    color: #fff;
+}
+.contact-2-5 img{
+    color: #fff;
+}
+.contact-2-4 h5{
+    margin: 0px;
+    font-size: 20px;
+}
+.contact-2-5 p{
+    font-size: 18px;
+}
+.contact-2-6{
+    background-color: #fff;
+    border: 1px solid #ececec;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 4px 6px #ececec;
+}
+
+.contact-3{
+        width: 100%;
+        height: 600px;
+        padding: 20px 0px;
+    }
+    .contact-3 iframe{
+        width: 100%;
+        height: 600px;
+    }
+.contact-2-8{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px 0px; 
+    
+}
+.contact-2-8 input{
+    resize: none;
+    width: 100%;
+    color: #515151;
+    outline: none;
+    padding: 13px 20px;
+    display: block;
+    background-color: #e6e6e6;
+    border: none;
+    border-radius: 10px;
+}
+.contact-2-9{
+     display: flex;
+    align-items: start;
+    justify-content: start;
+}
+.contact-2-9 input{
+    resize: none;
+    width: 100%;
+    color: #515151;
+    outline: none;
+    padding: 90px 20px;
+    display: block;
+    background-color: #e6e6e6;
+    border: none;
+    border-radius: 10px;
+}
+.contact-2-10 input{
+    color: #fff;
+    background-color: #a70000;
+    border-radius: 8px;
+    flex: none;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 20px 30px;
+    line-height: 1em;
+    display: inline-flex;
+    position: relative;
+    overflow: hidden;
+    border: none;
+    font-size: 18px;
+}
+
+@media(min-width:320px) and (max-width:768px){
+    .contact-2-1{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .contact-2-2{
+        padding: 10px;
+    }
+    .contact-2-5{
+        padding: 10px;
+    }
+    
+    .contact-2-6{
+        padding: 10px;
+    }
+
+}

@@ -1,0 +1,51 @@
+.servicespart4 {
+  border-bottom: 1px solid #17012c1a;
+  padding: 22px 0;
+  position: relative !important;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.servicespart4-1 {
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.servicespart4-2 {
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  min-width: 100%;
+  display: flex;
+}
+
+.servicespart4-3,
+.servicespart4-4 {
+  flex-wrap: nowrap;
+  gap: 24px;
+  margin: 0 12px;
+  display: flex;
+  color: transparent;
+  -webkit-text-stroke: 1.5px #17012c40;
+  font-size: 120px;
+  font-weight: 800;
+  line-height: 144px;
+  animation: slide-left 40s linear infinite;
+}
+
+@keyframes slide-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@media (min-width: 320px) and (max-width: 768px) {
+  .servicespart4-3,
+  .servicespart4-4 {
+    font-size: 50px;
+    line-height: 60px;
+    -webkit-text-stroke: 1px #17012c40;
+  }
+}

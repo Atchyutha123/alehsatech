@@ -1,0 +1,101 @@
+.alehsa{
+    background-image: url("herobanner 2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.alehsa-1{
+    padding-top: 200px;
+    padding-bottom: 200px;
+    max-width: 800px;
+}
+.alehsa-1-1 h5{
+    font-size: 23px;
+    margin: 0px;
+    margin-bottom: 12px;
+    color: #000;
+    font-weight: 500;
+}
+.alehsa-1-1 h1{
+    font-size: 75px;
+    margin-top: 0px;
+    font-weight: 800;
+    margin-bottom: 23px;
+}
+.alehsa-1-1 p{
+    font-size: 17px;
+    margin-top: 0px;
+    margin-bottom: 28px;
+}
+.alehsa-1-2{
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    display: flex;
+}
+.alehsa-1-2 a{
+    color: #fff;
+    background-color: #a70000;
+    border-radius: 8px;
+    flex: none;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 20px 30px;
+    line-height: 1em;
+    display: inline-flex;
+    position: relative;
+    text-decoration: none;
+}
+
+.alehsa-2 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 14px;
+}
+
+.slider-container-4 {
+  background-color: #fff;
+  border: 1px solid #888;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.slider-container-4 img {
+  width: 150px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (min-width: 1200px) {
+  .slider-container-4 img {
+    width: 180px;
+  }
+}
+
+@media (max-width: 1199px) and (min-width: 768px) {
+  .alehsa-2 {
+    padding: 15px 10px;
+  }
+
+  .slider-container-4 img {
+    width: 140px;
+  }
+}
+
+@media (max-width: 767px) {
+  .alehsa-2 {
+    padding: 10px 8px;
+  }
+
+  .slider-container-4 {
+    border: none;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .slider-container-4 img {
+    width: 100px;
+  }
+}
+

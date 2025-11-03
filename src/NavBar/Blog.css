@@ -1,0 +1,111 @@
+.blog{
+    text-align: center;
+    background-color: rgb(81, 79, 79);
+    padding: 20px;
+    max-height: 300px;
+    height: 300px;
+}
+.blog h1{
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+}
+.blog-1{
+    border: 2px solid white;
+    border-radius: 100px;
+    margin: 0;
+    font-weight: 700;
+    display: inline-flex;
+    padding: 0px 10px;
+}
+.blog-1 ol{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 5px 0px;
+    padding-left: 10px;
+}
+.blog-1 li a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.blog-1 li a :hover{
+    color: brown;
+}
+
+.blog-2{
+    background-image: url("blog_shape-1.svg");
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: 20%;
+    background-color: #f6f9fc;
+    padding: 30px 0px;
+}
+.blog-2-1{
+    max-width: 1200px;
+    margin: 0px auto;
+    padding: 0px 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+.blog-2-2{
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    display: flex;
+}
+.blog-2-3 img{
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    transition: all .5s ease-in-out;
+    cursor: pointer;
+}
+.blog-2-3 img:hover{
+     transform: scalex(1.0);
+}
+.blog-2-4{
+    background-color: white;
+    border: 0;
+    border-radius: 0 0 10px 10px;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    display: flex;
+    box-shadow: 0 4px 25px #0000000f;
+    padding: 15px 20px;
+}
+.blog-2-5{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.blog-2-5 p{
+    font-size: 18px;
+}
+.blog-2-6 h2{
+    font-size: 25px;
+    cursor: pointer;
+}
+.blog-2-6 h2:hover{
+    color: rgb(215, 22, 22);
+}
+.blog-2-7 a{
+    text-decoration: none;
+    font-size: 18px;
+}
+.blog-2-7 a:hover{
+    color: rgb(215, 22, 22);;
+}
+
+@media (min-width:320px) and (max-width:768px){
+    .blog-2-1{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }    
+}

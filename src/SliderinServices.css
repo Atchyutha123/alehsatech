@@ -1,0 +1,26 @@
+.slick-slide > div {
+  display: flex !important;
+  justify-content: center;
+}
+
+.slider-container{
+    background-color: rgb(179, 35, 35);
+    padding: 15px 0;
+}
+.slider{
+    align-items: center;
+    gap: 24px;
+    width: max-content;
+    display: flex;
+}
+.slider img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 0 solid;
+    margin: 0;
+    padding: 0;
+}
+.slider h3{
+    margin: 0px;
+}

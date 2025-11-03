@@ -1,0 +1,490 @@
+.blog{
+    text-align: center;
+    background-color: rgb(81, 79, 79);
+    padding: 20px;
+    max-height: 300px;
+    height: 300px;
+}
+.blog h1{
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+}
+.blog-1{
+    border: 2px solid white;
+    border-radius: 100px;
+    margin: 0;
+    font-weight: 700;
+    display: inline-flex;
+    padding: 0px 10px;
+}
+.blog-1 ol{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 5px 0px;
+    padding-left: 10px;
+}
+.blog-1 li a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.blog-1 a :hover{
+    color: brown;
+}
+
+.blogdetails-2 {
+  background-color: #fafaff;
+  padding: 60px 20px;
+  background-image: url("watermark2.png");
+  background-size: 50%;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.blogdetails-2-1 {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+}
+
+.blogdetails-2-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.blogdetails-2-3 {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.blogdetails-2-3 h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a0025;
+  margin-bottom: 10px;
+}
+
+.blogdetails-2-3 input {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+  background-color: #cdc9c9;
+}
+
+.blogdetails-2-4 {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.blogdetails-2-4 h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a0025;
+  margin-bottom: 10px;
+}
+
+.blogdetails-2-5 ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.blogdetails-2-5 ul li {
+  background-color: #f7f7fa;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.blogdetails-2-5 ul li:hover {
+  background-color: #e9e1ff;
+  transform: translateY(-2px);
+}
+
+.blogdetails-2-5 ul li a {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.blogdetails-2-6 {
+  margin-top: 20px;
+}
+
+.blogdetails-2-6 h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a0025;
+  margin-bottom: 10px;
+}
+
+.blogdetails-2-7 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f9f9fc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.blogdetails-2-7:hover {
+  background-color: #e9e1ff;
+}
+
+.blogdetails-2-7 img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.blogdetails-2-7 h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.blogdetails-2-7 h3 a {
+  text-decoration: none;
+  color: #1a0025;
+  transition: 0.3s;
+}
+
+.blogdetails-2-7 h3 a:hover {
+  color: #b22222;
+}
+
+.blagdetails-2-8 {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.blagdetails-2-8 h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a0025;
+  margin-bottom: 10px;
+}
+
+.blogdetails-2-9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.blogdetails-2-9 a {
+  background-color: #f7f7fa;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.blogdetails-2-9 a:hover {
+  background-color: #b22222;
+  color: #fff;
+}
+
+.blogdetail-2-11{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+.blogdetail-2-11 img{
+    border-radius: 10px;
+    width: 600px;
+    height: 350px;
+}
+.blogdetail-2-12 h2{
+    font-size: 30px;
+}
+.blogdetail-2-12 p{
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 30px; 
+}
+.blogdetail-2-13{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.blogdetail-2-14 img{
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+}
+.blogdetail-2-15 p{
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 30px;  
+}
+.blogdetail-2-16{
+    display: flex;
+    gap: 20px;
+}
+.blogdetail-2-16 button{
+    background-color: #fff;
+    color: black;
+    box-shadow: 0px 3px 4px #333;
+}
+.blogdetail-2-16 button:hover{
+    background-color: #b22222;
+    color: #fff;
+}
+.blogdetail-2-17{
+    background-color: #f3f4f6;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    display: flex;
+    border-radius: 12px;
+    margin-top: 50px;
+    justify-content: center;
+}
+.blogdetail-2-18 img{
+    width: 70%;
+    height: auto;
+    border-radius: 20px;
+}
+.blogdetail-2-19 h3{
+    font-size: 30px;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+.blogdetail-2-19 span{
+    color: #b22222;
+    font-size: 17px;
+}
+.blogdetail-2-19 p{
+    font-size: 18px;
+}
+.blogdetail-3{
+    margin-top: 30px;
+}
+.blogdetail-3 h3{
+    font-size: 30px;
+}
+.blogdetail-3-1{
+    display: flex;
+    gap: 20px;
+}
+.blogdetail-3-2{
+    flex: none;
+    width: 110px;
+    height: 110px;
+    border-radius: 15px;
+}
+.blogdetail-3-2 img{
+    width: 100%;
+    height: auto;
+}
+.blogdetail-3-4{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.blogdetail-3-4 p{
+    margin-bottom: 0px;
+}
+.blogdetail-3-4 h3{
+    margin-top: 0px;
+}
+.blogdetail-3-4 span{
+    color: #b22222;
+    font-size: 19px;
+    font-weight: bold;
+}
+.blogdetail-3-3 p{
+    margin-top: 0px;
+    font-size: 18px;
+}
+
+.blogdetails-4 h2{
+    font-size: 30px;
+}
+.blogdetails-4-3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.blogdetails-4-4{
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+.blogdetails-4-4 input{
+    border: 1px solid #e6e6e6;
+    resize: none;
+    width: 100%;
+    color: var(--body-color);
+    outline: none;
+    padding: 13px 20px;
+    display: block;
+    border-radius: 10px;
+}
+.blogdetails-4-5{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.blogdetails-4-5 input{
+    border: 1px solid #e6e6e6;
+    resize: none;
+    width: 100%;
+    color: black;
+    outline: none;
+    padding: 13px 20px;
+    display: block;
+    border-radius: 10px;
+}
+.blogdetails-4-6{
+    margin-top: 30px; 
+}
+.blogdetails-4-6 input{
+    background-color: #b22222;
+    color: #fff;
+    font-size: 17px;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .blogdetails-2-1 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .blogdetail-2-11 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .blogdetail-2-17 {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .blogdetail-2-18 img {
+    width: 50%;
+  }
+
+  .blogdetail-2-19 h3 {
+    font-size: 22px;
+  }
+  .blogdetail-3-1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .blogdetail-3-2 {
+    width: 80px;
+    height: 80px;
+  }
+
+  .blogdetail-3-3 {
+    width: 100%;
+  }
+
+  .blogdetail-2-16 {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .blogdetail-2-16 button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .blogdetails-4 h2 {
+    text-align: center;
+    font-size: 26px;
+  }
+
+  .blogdetails-4-3 {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .blogdetails-4-4 {
+    width: 100%;
+  }
+
+  .blogdetails-4-5 input {
+    font-size: 15px;
+  }
+
+  .blogdetails-4-6 {
+    text-align: center;
+  }
+
+  .blogdetails-2-3,
+  .blogdetails-2-4,
+  .blagdetails-2-8 {
+    padding: 20px;
+  }
+
+  .blogdetails-2-7 img {
+    width: 60px;
+    height: 60px;
+  }
+
+  h2, h3, h4 {
+    font-size: 1.1rem;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blogdetails-2 {
+    padding: 40px 15px;
+  }
+
+  .blogdetail-2-12 h2 {
+    font-size: 22px;
+  }
+
+  .blogdetail-2-12 p {
+    font-size: 16px;
+  }
+
+  .blogdetail-2-17 {
+    padding: 15px;
+  }
+
+  .blogdetails-4-6 input {
+    width: 100%;
+  }
+
+  .blogdetail-3 h2 {
+    font-size: 24px;
+  }
+}
